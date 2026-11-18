@@ -1,19 +1,19 @@
+import Sidebar from './components/Sidebar';
 import Header from './components/Header';
 import About from './components/About';
-import Education from './components/Education';
 import Experience from './components/Experience';
-import Footer from './components/Footer';
+import Education from './components/Education';
 
 function App() {
   return (
-    <div>
-      <Header />
-      <main>
+    <div className="min-h-screen w-full bg-white flex flex-col md:flex-row">
+      <Sidebar />
+      <main className="w-full md:w-2/3 p-8 md:p-12">
+        <Header />
         <About />
-        <Education />
         <Experience />
+        <Education />
       </main>
-      <Footer />
     </div>
   );
 }

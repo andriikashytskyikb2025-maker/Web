@@ -1,0 +1,169 @@
+/* Блокова модель та скидання відступів */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Селектор тегу */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #e5e7eb;
+  color: #2d3748;
+  line-height: 1.6;
+  padding: 30px 15px;
+}
+
+/* Селектор ID + Flexbox макет */
+#main-cv {
+  max-width: 900px;
+  margin: 0 auto;
+  display: flex;
+  background-color: #ffffff;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  border: 1px solid #cbd5e1;
+}
+
+/* Селектори класів */
+.sidebar {
+  width: 35%;
+  background-color: #283635;
+  color: #ffffff;
+  padding: 35px 25px;
+}
+
+.photo-wrapper {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.profile-photo {
+  width: 170px;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 3px solid #4a6361;
+}
+
+.contact-info {
+  margin-bottom: 30px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #4a6361;
+  font-size: 0.9rem;
+}
+
+.contact-info p {
+  margin-bottom: 10px;
+  word-break: break-all;
+}
+
+/* Селектор атрибуту */
+a[href] {
+  color: #e2e8f0;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+/* Псевдоклас 1: :hover */
+a[href]:hover {
+  color: #81e6d9;
+  text-decoration: underline;
+}
+
+.sidebar-section {
+  margin-bottom: 30px;
+}
+
+.sidebar-section h2 {
+  font-size: 1.15rem;
+  letter-spacing: 1.5px;
+  margin-bottom: 12px;
+  padding-bottom: 6px;
+  border-bottom: 2px solid #4a6361;
+  color: #ffffff;
+}
+
+.skills-list, .lang-list {
+  list-style-position: inside;
+  font-size: 0.95rem;
+}
+
+.skills-list li, .lang-list li {
+  margin-bottom: 6px;
+}
+
+/* Псевдоклас 2: :first-child */
+.skills-list li:first-child {
+  font-weight: bold;
+  color: #81e6d9;
+}
+
+/* Права колонка */
+.content {
+  width: 65%;
+  padding: 40px 35px;
+}
+
+.cv-header h1 {
+  font-size: 2.5rem;
+  line-height: 1.15;
+  color: #283635;
+  margin-bottom: 25px;
+}
+
+.content-section {
+  margin-bottom: 28px;
+}
+
+.content-section h2 {
+  font-size: 1.25rem;
+  color: #283635;
+  letter-spacing: 1px;
+  border-bottom: 2px solid #283635;
+  padding-bottom: 5px;
+  margin-bottom: 15px;
+}
+
+.job-item {
+  margin-bottom: 20px;
+}
+
+.job-item h3 {
+  font-size: 1.15rem;
+  color: #1a202c;
+}
+
+.job-title {
+  margin-bottom: 8px;
+  color: #2c7a7b !important;
+}
+
+.job-item ul {
+  padding-left: 20px;
+}
+
+.job-item li {
+  margin-bottom: 5px;
+  font-size: 0.95rem;
+}
+
+.edu-years {
+  color: #718096;
+  font-size: 0.9rem;
+}
+
+/* Медіазапит для вузьких екранів (мобільні пристрої) */
+@media (max-width: 768px) {
+  #main-cv {
+    flex-direction: column;
+  }
+
+  .sidebar, .content {
+    width: 100%;
+    padding: 25px 20px;
+  }
+
+  .cv-header h1 {
+    font-size: 2rem;
+  }
+}
