@@ -1,0 +1,346 @@
+/* Блокова модель та скидання відступів */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Селектор тегу */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #e5e7eb;
+  color: #2d3748;
+  line-height: 1.6;
+  padding: 30px 15px;
+}
+
+/* Селектор ID + Flexbox макет */
+#main-cv {
+  max-width: 900px;
+  margin: 0 auto;
+  display: flex;
+  background-color: #ffffff;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  border: 1px solid #cbd5e1;
+}
+
+/* Селектори класів */
+.sidebar {
+  width: 35%;
+  background-color: #283635;
+  color: #ffffff;
+  padding: 35px 25px;
+}
+
+.photo-wrapper {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.profile-photo {
+  width: 170px;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 3px solid #4a6361;
+}
+
+.contact-info {
+  margin-bottom: 30px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #4a6361;
+  font-size: 0.9rem;
+}
+
+.contact-info p {
+  margin-bottom: 10px;
+  word-break: break-all;
+}
+
+/* Селектор атрибуту */
+a[href] {
+  color: #e2e8f0;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+/* Псевдоклас 1: :hover */
+a[href]:hover {
+  color: #81e6d9;
+  text-decoration: underline;
+}
+
+.sidebar-section {
+  margin-bottom: 30px;
+}
+
+.sidebar-section h2 {
+  font-size: 1.15rem;
+  letter-spacing: 1.5px;
+  margin-bottom: 12px;
+  padding-bottom: 6px;
+  border-bottom: 2px solid #4a6361;
+  color: #ffffff;
+}
+
+.skills-list, .lang-list {
+  list-style-position: inside;
+  font-size: 0.95rem;
+}
+
+.skills-list li, .lang-list li {
+  margin-bottom: 6px;
+}
+
+/* Псевдоклас 2: :first-child */
+.skills-list li:first-child {
+  font-weight: bold;
+  color: #81e6d9;
+}
+
+/* Права колонка */
+.content {
+  width: 65%;
+  padding: 40px 35px;
+}
+
+.cv-header h1 {
+  font-size: 2.5rem;
+  line-height: 1.15;
+  color: #283635;
+  margin-bottom: 25px;
+}
+
+.content-section {
+  margin-bottom: 28px;
+}
+
+.content-section h2 {
+  font-size: 1.25rem;
+  color: #283635;
+  letter-spacing: 1px;
+  border-bottom: 2px solid #283635;
+  padding-bottom: 5px;
+  margin-bottom: 15px;
+}
+
+.job-item {
+  margin-bottom: 20px;
+}
+
+.job-item h3 {
+  font-size: 1.15rem;
+  color: #1a202c;
+}
+
+.job-title {
+  margin-bottom: 8px;
+  color: #2c7a7b !important;
+}
+
+.job-item ul {
+  padding-left: 20px;
+}
+
+.job-item li {
+  margin-bottom: 5px;
+  font-size: 0.95rem;
+}
+
+.edu-years {
+  color: #718096;
+  font-size: 0.9rem;
+}
+
+/* Медіазапит для вузьких екранів (мобільні пристрої) */
+@media (max-width: 768px) {
+  #main-cv {
+    flex-direction: column;
+  }
+
+  .sidebar, .content {
+    width: 100%;
+    padding: 25px 20px;
+  }
+
+  .cv-header h1 {
+    font-size: 2rem;
+  }
+}
+
+/* === Кнопка перемикання теми === */
+.theme-btn {
+  padding: 8px 14px;
+  cursor: pointer;
+  border: 1px solid #a3c6be;
+  background-color: transparent;
+  color: inherit;
+  border-radius: 5px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.theme-btn:hover {
+  background-color: #a3c6be;
+  color: #1a1a1a;
+}
+
+/* === Картки коментарів (Завдання 2) === */
+.comment-card {
+  border-left: 3px solid #a3c6be;
+  background-color: rgba(163, 198, 190, 0.1);
+  padding: 12px 15px;
+  margin-bottom: 12px;
+  border-radius: 0 6px 6px 0;
+}
+
+.comment-card h4 {
+  margin: 0 0 6px 0;
+  font-size: 0.95rem;
+}
+
+.comment-card p {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+/* === Футер (Завдання 1) === */
+.cv-footer {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 15px 20px;
+  font-size: 0.85rem;
+  border-top: 1px solid #ccc;
+  word-break: break-all;
+}
+
+/* === Модальне вікно (Завдання 3) === */
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.65);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal.hidden {
+  display: none;
+}
+
+.modal-content {
+  background-color: #ffffff;
+  color: #222222;
+  padding: 25px;
+  border-radius: 8px;
+  width: 90%;
+  max-width: 400px;
+  position: relative;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.modal-content form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.modal-content label {
+  display: flex;
+  flex-direction: column;
+  font-size: 0.9rem;
+  gap: 4px;
+}
+
+.modal-content input,
+.modal-content textarea,
+.modal-content button {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.modal-content button {
+  background-color: #2c3e50;
+  color: #fff;
+  cursor: pointer;
+  font-weight: bold;
+  margin-top: 5px;
+}
+
+/* === Нічна тема (Завдання 4) === */
+body.dark-theme {
+  background-color: #121212;
+  color: #e0e0e0;
+}
+
+body.dark-theme .content,
+body.dark-theme .cv-container {
+  background-color: #1e1e1e;
+  color: #e0e0e0;
+}
+
+body.dark-theme .modal-content {
+  background-color: #242424;
+  color: #f0f0f0;
+}
+/* === Виправлення ширини на весь екран === */
+body {
+  display: block !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+#main-cv.cv-container {
+  display: flex !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  min-height: 100vh !important;
+  margin: 0 !important;
+}
+
+aside.sidebar {
+  width: 300px !important; /* Фіксована ширина лівої колонки */
+  flex-shrink: 0 !important;
+}
+
+main.content {
+  flex: 1 !important; /* Права колонка заповнює весь простір, що залишився */
+  width: auto !important;
+  max-width: none !important;
+}
+
+/* === Футер на всю ширину === */
+.cv-footer {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  padding: 20px 30px !important;
+  box-sizing: border-box !important;
+}
+
+/* === Виправлення світлих заголовків у нічній темі === */
+body.dark-theme .content h1,
+body.dark-theme .content h2,
+body.dark-theme .content h3,
+body.dark-theme .job-item h3,
+body.dark-theme .edu-item h3 {
+  color: #f0f0f0 !important;
+}
+
+body.dark-theme .content section h2 {
+  border-bottom-color: #444444 !important;
+}

@@ -182,3 +182,170 @@
     border-right-color: var(--border);
   }
 }
+
+.highlight-role {
+  color: #a3c6be;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.theme-btn {
+  padding: 8px 14px;
+  cursor: pointer;
+  border: 1px solid #a3c6be;
+  background-color: transparent;
+  color: inherit;
+  border-radius: 5px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.theme-btn:hover {
+  background-color: #a3c6be;
+  color: #1a1a1a;
+}
+
+.comment-card {
+  border-left: 3px solid #a3c6be;
+  background-color: rgba(163, 198, 190, 0.1);
+  padding: 12px 15px;
+  margin-bottom: 12px;
+  border-radius: 0 6px 6px 0;
+}
+
+.comment-card h4 {
+  margin: 0 0 6px 0;
+  font-size: 0.95rem;
+}
+
+.comment-card p {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.cv-footer {
+  width: 100%;
+  padding: 20px 30px;
+  font-size: 0.85rem;
+  border-top: 1px solid #ccc;
+  box-sizing: border-box;
+  word-break: break-all;
+}
+
+/* Модальне вікно */
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.65);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background-color: #ffffff;
+  color: #222222;
+  padding: 25px;
+  border-radius: 8px;
+  width: 90%;
+  max-width: 400px;
+  position: relative;
+}
+
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.modal-content form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.modal-content label {
+  display: flex;
+  flex-direction: column;
+  font-size: 0.9rem;
+  gap: 4px;
+}
+
+.modal-content input,
+.modal-content textarea,
+.modal-content button {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.modal-content button {
+  background-color: #2c3e50;
+  color: #fff;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* Нічна тема (body.dark-mode) */
+body.dark-mode {
+  background-color: #121212;
+  color: #e0e0e0;
+}
+
+body.dark-mode .content,
+body.dark-mode .cv-container {
+  background-color: #1e1e1e;
+  color: #e0e0e0;
+}
+
+body.dark-mode .content h1,
+body.dark-mode .content h2,
+body.dark-mode .content h3 {
+  color: #f0f0f0;
+}
+
+body.dark-mode .modal-content {
+  background-color: #242424;
+  color: #f0f0f0;
+}
+/* === Повернення двоколонкової структури === */
+#main-cv.cv-container {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: stretch !important;
+  width: 100% !important;
+  min-height: 100vh !important;
+}
+
+aside.sidebar {
+  width: 320px !important;
+  flex-shrink: 0 !important;
+}
+
+main.content {
+  flex: 1 !important;
+  padding: 40px !important;
+  box-sizing: border-box !important;
+}
+
+/* === Виправлення кольору всього тексту в нічній темі === */
+body.dark-mode .content,
+body.dark-mode .content p,
+body.dark-mode .content li,
+body.dark-mode .content h1,
+body.dark-mode .content h2,
+body.dark-mode .content h3,
+body.dark-mode .content strong {
+  color: #e6e6e6 !important;
+}
+
+body.dark-mode .content section h2 {
+  border-bottom: 1px solid #444444 !important;
+}

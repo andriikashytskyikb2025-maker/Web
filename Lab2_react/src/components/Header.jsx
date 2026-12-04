@@ -1,9 +1,12 @@
-function Header() {
+function Header({ theme, toggleTheme }) {
   return (
-    <header className="mb-6">
-      <h1 className="text-4xl font-extrabold tracking-widest text-[#283635] leading-tight">
+    <header className="cv-header" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start' }}>
+      <h1 style={{ letterSpacing: '2px', textTransform: 'uppercase' }}>
         ANDRII <br /> KASHYTSKYI
       </h1>
+      <button onClick={toggleTheme} className="theme-btn">
+        {theme === 'light' ? 'Dark Mode' : 'Light Mode'}
+      </button>
     </header>
   );
 }
