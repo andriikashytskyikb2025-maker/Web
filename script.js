@@ -25,7 +25,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
 
   // 2. Завантаження коментарів із JSONPlaceholder
-  const variantNumber = 16; // <-- ЗАМІНИ НА СВІЙ ПОРЯДКОВИЙ НОМЕР У ЖУРНАЛІ ГРУПИ
+  const variantNumber = 16; 
   const commentsContainer = document.getElementById('comments-container');
 
   fetch(`https://jsonplaceholder.typicode.com/posts/${variantNumber}/comments`)
